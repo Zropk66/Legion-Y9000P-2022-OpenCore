@@ -1,0 +1,11 @@
+# Kext bundles are signed artifacts; line-ending conversion changes the bytes inside them
+*.efi binary
+*.kext/** -text
+EFI/** -text
+*.aml binary
+*.dmg binary
+*.zip binary
+*.dat binary
+*.dsl -text
+*.md text eol=lf
+*.py text eol=lf

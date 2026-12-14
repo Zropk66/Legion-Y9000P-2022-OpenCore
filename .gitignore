@@ -1,0 +1,23 @@
+# Machine-specific identifiers and the hardware report that carries them
+local/
+report.json
+
+# Local analysis material and firmware dumps
+research/
+acpi-tables/
+acpi-dsl/
+backups/
+scripts/
+
+# External tooling, obtained separately
+tools/
+
+# Bulk material that is downloaded, not authored
+com.apple.recovery.boot/
+repos/
+dl/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
